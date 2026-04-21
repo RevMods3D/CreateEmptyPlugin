@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="CreateEmptyPlugin.csproj" Id="941a2b06-cfe3-49e4-a9a2-8da5100624ad">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
