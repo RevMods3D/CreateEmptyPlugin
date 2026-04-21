@@ -49,20 +49,21 @@
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="FrostyControls">
-      <HintPath>D:\Tools\Modding\Frosty 1.0.6.3\FrostyEditor\FrostyControls.dll</HintPath>
+    <Reference Include="FrostyControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\Tools\Modding\Frosty 1.0.7\FrostyControls.dll</HintPath>
     </Reference>
-    <Reference Include="FrostyCore">
-      <HintPath>D:\Tools\Modding\Frosty 1.0.6.3\FrostyEditor\FrostyCore.dll</HintPath>
+    <Reference Include="FrostyCore, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\Tools\Modding\Frosty 1.0.7\FrostyCore.dll</HintPath>
     </Reference>
-    <Reference Include="FrostyHash">
-      <HintPath>D:\Tools\Modding\Frosty 1.0.6.3\FrostyEditor\FrostyHash.dll</HintPath>
+    <Reference Include="FrostyHash, Version=1.0.8652.37062, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\Tools\Modding\Frosty 1.0.7\FrostyHash.dll</HintPath>
     </Reference>
-    <Reference Include="FrostySdk">
-      <HintPath>D:\Tools\Modding\Frosty 1.0.6.3\FrostyEditor\FrostySdk.dll</HintPath>
-    </Reference>
-    <Reference Include="NFS17SDK">
-      <HintPath>D:\Tools\Modding\Frosty 1.0.6.3\FrostyEditor\Profiles\NFS17SDK.dll</HintPath>
+    <Reference Include="FrostySdk, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>D:\Tools\Modding\Frosty 1.0.7\FrostySdk.dll</HintPath>
     </Reference>
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />

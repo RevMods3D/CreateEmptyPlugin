@@ -18,6 +18,7 @@ namespace CreateEmptyPlugin.Windows
         public CreateEmptyAssetWindow()
         {
             InitializeComponent();
+            pathSelector.ItemsSource = App.AssetManager.EnumerateEbx();
         }
 
         private void AssetNameTextBox_TextChanged(object sender, TextChangedEventArgs e)
